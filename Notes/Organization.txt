@@ -1,0 +1,2 @@
+Python function files that contain formulas verified by trustworthy sources and are fully tested with data contain VC in title
+Example files that call and use funcitons from the formulas library will begin with EX 
